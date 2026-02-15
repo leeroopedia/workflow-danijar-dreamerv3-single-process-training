@@ -1,0 +1,28 @@
+# Core ML framework
+jax[cuda12]>=0.4.20
+jaxlib>=0.4.20
+ninjax>=1.0
+optax>=0.1.7
+chex>=0.1.7
+
+# DreamerV3 dependencies
+elements-ai>=0.5
+embodied>=0.5
+portal-ai>=0.2
+cloudpickle>=2.2.1
+einops>=0.6.1
+
+# Configuration
+ruamel.yaml>=0.17
+
+# Numerical
+numpy>=1.24
+
+# System monitoring
+psutil>=5.9
+
+# Environment suites (install as needed)
+# ale-py>=0.8           # Atari
+# dm-control>=1.0       # DeepMind Control Suite
+# crafter>=1.8          # Crafter
+# procgen>=0.10         # ProcGen

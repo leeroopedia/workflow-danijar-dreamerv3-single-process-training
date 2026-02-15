@@ -1,0 +1,11 @@
+# Crafter Configuration
+# ======================
+# Preset for training on the Crafter open-world survival environment.
+# Usage: python scripts/train.py --configs crafter
+
+task: crafter_reward
+
+run:
+  steps: 1.1e6
+  envs: 1
+  train_ratio: 512

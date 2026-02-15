@@ -1,0 +1,36 @@
+# Debug Configuration
+# ====================
+# Minimal sizes for fast iteration and debugging.
+# Usage: python scripts/train.py --configs debug
+
+batch_size: 8
+batch_length: 10
+report_length: 5
+
+jax:
+  platform: cpu
+  debug: true
+  prealloc: false
+
+run:
+  envs: 4
+  report_every: 10
+  log_every: 5
+  save_every: 15
+  train_ratio: 8
+  debug: true
+
+replay:
+  size: 1e4
+
+agent:
+  dyn:
+    rssm: {deter: 8, hidden: 3, stoch: 2, classes: 4, blocks: 4}
+  enc:
+    simple: {layers: 1, units: 8}
+  dec:
+    simple: {layers: 1, units: 8}
+  rewhead: {layers: 1, units: 8, bins: 5}
+  conhead: {layers: 1, units: 8}
+  policy: {layers: 1, units: 8}
+  value: {layers: 1, units: 8, bins: 5}

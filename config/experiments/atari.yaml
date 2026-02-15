@@ -1,0 +1,10 @@
+# Atari Configuration
+# ====================
+# Preset for training on Atari games (e.g., Pong, Breakout, Seaquest).
+# Usage: python scripts/train.py --configs atari --task atari_pong
+
+task: atari_pong
+
+run:
+  steps: 5.1e7
+  train_ratio: 32

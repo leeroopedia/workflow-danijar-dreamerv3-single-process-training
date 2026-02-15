@@ -1,0 +1,14 @@
+# DeepMind Control Suite (Vision) Configuration
+# ===============================================
+# Preset for training on DMC tasks using pixel observations.
+# Usage: python scripts/train.py --configs dmc_vision --task dmc_walker_walk
+
+task: dmc_walker_walk
+
+env:
+  dmc:
+    proprio: false
+
+run:
+  steps: 1.1e6
+  train_ratio: 256
